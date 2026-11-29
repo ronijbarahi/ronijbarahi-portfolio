@@ -18,6 +18,7 @@ window.PROJECTS = [
   {
     slug: "the-nepali-kitchen",
     featured: true,
+    seoDescription: "Logo and brand identity for The Nepali Kitchen: an English and Chinese lockup, a mountain mark and a red and cream pattern for the whole restaurant.",
     client: "The Nepali Kitchen",
     title: "A taste of Nepal, in two languages",
     year: "2026",
@@ -50,6 +51,7 @@ window.PROJECTS = [
   {
     slug: "olivias-wine-bar",
     featured: true,
+    seoDescription: "Logo and brand identity for Olivia's Wine Bar in Queens, New York: a script wordmark, a burgundy and gold palette and a warm, never stuffy tone.",
     client: "Olivia's Wine Bar",
     title: "Pour something worth remembering",
     year: "2026",

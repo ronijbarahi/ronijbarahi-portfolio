@@ -271,9 +271,22 @@ ${P.map(p => `- [${p.client}: ${p.title}](${SITE}/work/${p.slug}): ${p.summary}`
 /* ---------- Sitemap and robots ---------- */
 const today = new Date().toISOString().slice(0, 10);
 const urls = ['/', '/logo-designer-nepal', '/work', ...P.map(p => `/work/${p.slug}`), '/contact'];
+// <lastmod> is the day a page's content last changed, not the day of the build. Search engines
+// ignore dates that are always "today", so scripts/lastmod.json remembers a fingerprint of each page
+// and only moves its date when the page really changes. Commit that file with the rest.
+const crypto = require('crypto');
+const fileFor = u => u === '/' ? 'index.html' : u === '/work' ? 'work.html' : `${u.slice(1)}.html`;
+let lastmod = {};
+try { lastmod = JSON.parse(read('scripts/lastmod.json')); } catch (e) { /* first run: every page is dated today */ }
+const stamped = {};
+urls.forEach(u => {
+  const hash = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, fileFor(u)))).digest('hex');
+  stamped[u] = lastmod[u] && lastmod[u].hash === hash ? lastmod[u] : { hash, date: today };
+});
+write('scripts/lastmod.json', JSON.stringify(stamped, null, 1) + '\n');
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}
+${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${stamped[u].date}</lastmod></url>`).join('\n')}
 </urlset>
 `);
 write('robots.txt', `User-agent: *
