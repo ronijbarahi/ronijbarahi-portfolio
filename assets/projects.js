@@ -16,6 +16,32 @@
 
 window.PROJECTS = [
   {
+    slug: "olivias-wine-bar",
+    featured: true,
+    client: "Olivia's Wine Bar",
+    title: "Pour something worth remembering",
+    year: "2026",
+    category: "Wine bar",
+    summary: "Identity, voice and brand guidelines for a new neighbourhood wine bar in Whitestone, Queens: a script wordmark, a burgundy and gold palette and a tone that is elegant but never stuffy.",
+    cover: "08.jpg",
+    swatch: { bg: "#4D111C", fg: "#F0E6C2" },
+    alt: {
+      "08.jpg": "Olivia's Wine Bar projecting sign on a brick building at dusk",
+      "03.jpg": "Olivia's Wine Bar campaign with a coupe glass and the line Pour decisions, perfect evenings",
+      "01.jpg": "Olivia's script wordmark in cream over warm low light photography",
+      "02.jpg": "Olivia's colour palette of Velvet Burgundy, Antique Gold, Candle Cream, white and black",
+      "09.jpg": "Olivia's invitation card held against a burgundy velvet curtain beside the matching poster",
+      "11.jpg": "Olivia's hand drawn illustration beside a gold foil kraft paper bag"
+    },
+    chapters: [
+      { label: "Brief", body: "Whitestone is a family neighbourhood with no wine bars nearby, so locals aged 30 to 50 often take an Uber far from home for a night out. Olivia's is a stylish, welcoming place close to home, with an extensive wine list and an Italian fusion menu from the chef at Mario's Pizza. The goal is a community gathering place with a busy calendar of wine tastings, guest chef nights and sports nights.", rows: [["03.jpg"]] },
+      { label: "Identity", body: "A flowing script wordmark, signed like a host's name on a reservation and rising about ten degrees from left to right, like an evening getting better. Wide set WINE BAR capitals give it a modern counterweight. The palette comes from the room itself: Velvet Burgundy, Candle Cream and a touch of Antique Gold, with Merriweather and Plus Jakarta Sans carrying the words.", rows: [["01.jpg", "02.jpg"], ["05.jpg"]] },
+      { label: "Voice", body: "Elegant but never stuffy, warm but never cheesy. One rule keeps it balanced: if a choice feels stuffy, make it warmer, and if it feels too casual, make it more refined. Lines like 'Every evening deserves a little Italian' and 'La dolce vita, one glass at a time' keep it local, playful and a little Italian.", rows: [["06.jpg", "07.jpg"]] },
+      { label: "Photography", body: "Warm, low light and close, like being inside Olivia's after dark. Real moments, deep shadows with room for type, and burgundy always somewhere in the frame.", rows: [["04.jpg"]] },
+      { label: "Applications", body: "From the street to the table: a projecting sign with an inviting line, invitation cards, hand drawn illustration and gold foil kraft paper bags.", rows: [["08.jpg"], ["09.jpg", "10.jpg"], ["11.jpg"]] }
+    ]
+  },
+  {
     slug: "bakehouse-ny",
     featured: true,
     client: "Bakehouse NY",
