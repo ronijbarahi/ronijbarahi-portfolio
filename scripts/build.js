@@ -56,7 +56,7 @@ const PERSON = {
   url: `${SITE}/`,
   image: `${SITE}/assets/ronij.jpg`,
   jobTitle: 'Graphic designer, logo designer and brand designer',
-  email: 'mailto:hello@ronijbarahi.com',
+  email: 'mailto:workwithronij@gmail.com',
   address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },
   knowsAbout: ['Graphic design', 'Logo design', 'Brand identity', 'Brand strategy', 'Packaging design', 'Brand guidelines', 'Website design'],
   areaServed: ['Nepal', 'Australia', 'New Zealand', 'United States', 'Canada'],
@@ -254,7 +254,7 @@ write('llms.txt', `# ${NAME}
 - Based in: Kathmandu, Nepal (UTC+5:45)
 - Services: logo design, brand identity, brand guidelines, packaging design, website design
 - Quotes: fixed quote after a short brief, in NPR for clients in Nepal and AUD for clients in Australia
-- Contact: hello@ronijbarahi.com or ${SITE}/contact
+- Contact: workwithronij@gmail.com or ${SITE}/contact
 - Instagram: https://www.instagram.com/ronijbarahi
 - Behance: https://www.behance.net/ronijbarahii
 
