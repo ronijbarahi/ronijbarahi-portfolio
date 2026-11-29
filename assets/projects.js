@@ -16,6 +16,37 @@
 
 window.PROJECTS = [
   {
+    slug: "the-nepali-kitchen",
+    featured: true,
+    client: "The Nepali Kitchen",
+    title: "A taste of Nepal, in two languages",
+    year: "2026",
+    category: "Restaurant",
+    summary: "A bilingual identity for a Nepali restaurant: a mountain triangle mark, an English and Chinese lockup, a red and cream palette and a geometric pattern for napkins, banners, walls and bags.",
+    cover: "06.jpg",
+    swatch: { bg: "#D02622", fg: "#FFE1C4" },
+    alt: {
+      "01.jpg": "The Nepali Kitchen logo with its Chinese name above a Nepali thali",
+      "02.jpg": "The Nepali Kitchen poster with a black and white mountain and a zigzag border",
+      "03.jpg": "The Nepali Kitchen red napkin wrapped around cutlery",
+      "04.jpg": "The Nepali Kitchen red business cards on a stone plate",
+      "05.jpg": "The Nepali Kitchen napkin folded on a plate",
+      "06.jpg": "The Nepali Kitchen table tent menu stand with the pattern along its base",
+      "07.jpg": "Hello Zhejiang, see you soon, a social post with the Nepali Kitchen pattern",
+      "08.jpg": "The Nepali Kitchen red tote bag leaning on a stone wall",
+      "09.jpg": "Two The Nepali Kitchen street banners, one red and one cream, on a lamp post",
+      "10.jpg": "Hands holding a cup with The Nepali Kitchen logo over the photograph",
+      "11.jpg": "The Nepali Kitchen geometric pattern as a restaurant wall mural",
+      "12.jpg": "The Nepali Kitchen mountain poster held against a white wall"
+    },
+    chapters: [
+      { label: "Brief", body: "The Nepali Kitchen is a Nepali restaurant with a name in two languages. The English name carries its Chinese name, 尼泊尔味道, beneath it, and a launch post that says 'Hello Zhejiang, see you soon' shows who it is talking to. The brand had to feel like Nepal and read easily in both languages.", rows: [["01.jpg", "02.jpg"]] },
+      { label: "Identity", body: "A triangle becomes a mountain peak above a stacked wordmark, with the Chinese name set below in a lighter weight so the two names sit together as one lockup. Red, cream and a deep maroon give it warmth and appetite, and a pattern of triangles and diamonds builds peaks and zigzags that can border a poster or fill a whole wall.", rows: [["09.jpg", "11.jpg"]] },
+      { label: "Applications", body: "Napkins, cutlery wraps, business cards, a table tent menu stand, a tote bag and a printed poster put the mark and the pattern on everything a guest sees or holds. The lockup runs cream on red and red on cream, so it holds on every surface.", rows: [["03.jpg", "04.jpg"], ["05.jpg", "06.jpg"], ["08.jpg", "12.jpg"]] },
+      { label: "Social", body: "Warm, direct lines like 'Hello Zhejiang, see you soon' sit beside the pattern with the Chinese line below. Close, human photography of food and hands, with mountains behind it all, gives the brand its heart.", rows: [["07.jpg", "10.jpg"]] }
+    ]
+  },
+  {
     slug: "olivias-wine-bar",
     featured: true,
     client: "Olivia's Wine Bar",
