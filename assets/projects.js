@@ -23,9 +23,10 @@ window.PROJECTS = [
     year: "2026",
     category: "Restaurant",
     summary: "A bilingual identity for a Nepali restaurant: a mountain triangle mark, an English and Chinese lockup, a red and cream palette and a geometric pattern for napkins, banners, walls and bags.",
-    cover: "06.jpg",
+    cover: "13.jpg",
     swatch: { bg: "#D02622", fg: "#FFE1C4" },
     alt: {
+      "13.jpg": "The Nepali Kitchen table number stand on a dark wooden table beside a red napkin",
       "01.jpg": "The Nepali Kitchen logo with its Chinese name above a Nepali thali",
       "02.jpg": "The Nepali Kitchen poster with a black and white mountain and a zigzag border",
       "03.jpg": "The Nepali Kitchen red napkin wrapped around cutlery",
