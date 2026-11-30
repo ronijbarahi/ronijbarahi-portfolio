@@ -65,12 +65,26 @@ window.PROJECTS = [
       "01.jpg": "Olivia's script wordmark in cream over warm low light photography",
       "02.jpg": "Olivia's colour palette of Velvet Burgundy, Antique Gold, Candle Cream, white and black",
       "09.jpg": "Olivia's invitation card held against a burgundy velvet curtain beside the matching poster",
-      "11.jpg": "Olivia's hand drawn illustration beside a gold foil kraft paper bag"
+      "11.jpg": "Olivia's hand drawn illustration beside a gold foil kraft paper bag",
+      "12.jpg": "Olivia's brand personality sheet: elegant but never stuffy, cool but never cold, warm but never cheesy, approachable but never careless",
+      "13.jpg": "Olivia's logo construction diagram showing the rising baseline, 2.74 to 1 proportion and WINE BAR descriptor",
+      "14.jpg": "Olivia's logo versions: gold on burgundy, burgundy on cream, cream on photography and black on white",
+      "15.jpg": "Olivia's logo clear space and minimum size, with the script only version for small sizes",
+      "16.jpg": "Six incorrect uses of the Olivia's logo: stretched, rotated, recoloured, retyped, with effects and on low contrast",
+      "17.jpg": "Merriweather, the primary typeface for Olivia's headlines, menus and body copy",
+      "18.jpg": "Plus Jakarta Sans, the secondary typeface for Olivia's labels, dates and prices",
+      "19.jpg": "Olivia's type weights: Merriweather Light and Regular, Plus Jakarta Sans Regular and Medium",
+      "20.jpg": "Olivia's type hierarchy with label, headline, body and details for a Guest Chef Series poster",
+      "21.jpg": "Olivia's colour balance: 55 percent Velvet Burgundy, 25 percent Candle Cream, 10 percent Antique Gold, 10 percent black and white",
+      "22.jpg": "Olivia's colour pairings with measured contrast ratios"
     },
     chapters: [
       { label: "Brief", body: "Whitestone is a family neighbourhood with no wine bars nearby, so locals aged 30 to 50 often take an Uber far from home for a night out. Olivia's is a stylish, welcoming place close to home, with an extensive wine list and an Italian fusion menu from the chef at Mario's Pizza. The goal is a community gathering place with a busy calendar of wine tastings, guest chef nights and sports nights.", rows: [["03.jpg"]] },
       { label: "Identity", body: "A flowing script wordmark, signed like a host's name on a reservation and rising about ten degrees from left to right, like an evening getting better. Wide set WINE BAR capitals give it a modern counterweight. The palette comes from the room itself: Velvet Burgundy, Candle Cream and a touch of Antique Gold, with Merriweather and Plus Jakarta Sans carrying the words.", rows: [["01.jpg", "02.jpg"], ["05.jpg"]] },
-      { label: "Voice", body: "Elegant but never stuffy, warm but never cheesy. One rule keeps it balanced: if a choice feels stuffy, make it warmer, and if it feels too casual, make it more refined. Lines like 'Every evening deserves a little Italian' and 'La dolce vita, one glass at a time' keep it local, playful and a little Italian.", rows: [["06.jpg", "07.jpg"]] },
+      { label: "Voice", body: "Elegant but never stuffy, warm but never cheesy. One rule keeps it balanced: if a choice feels stuffy, make it warmer, and if it feels too casual, make it more refined. Lines like 'Every evening deserves a little Italian' and 'La dolce vita, one glass at a time' keep it local, playful and a little Italian.", rows: [["06.jpg", "07.jpg"], ["12.jpg"]] },
+      { label: "Logo", body: "The wordmark is drawn on a rising baseline of about ten degrees, with WINE BAR set flush right beneath it at roughly a fifth of the logo height. The proportion is fixed at 2.74 to 1 and the clear space is half the height of the lowercase a on every side. It never goes below 30 mm in print or 140 px on screen, and below that the script works alone. Four colour versions cover every background, and six examples show what never to do.", rows: [["13.jpg"], ["14.jpg"], ["15.jpg"], ["16.jpg"]] },
+      { label: "Typography", body: "Two typefaces with two jobs. Merriweather, a warm serif with soft, slightly old world shapes, carries the feeling in headlines, taglines and menus. Plus Jakarta Sans, a clean geometric sans that echoes the WINE BAR lettering, carries the details: labels, dates and prices, set small and spaced out. Hierarchy comes from size and weight, never from italics, and both fonts are free for commercial use.", rows: [["17.jpg", "18.jpg"], ["19.jpg"], ["20.jpg"]] },
+      { label: "Colour", body: "Velvet Burgundy leads at about 55 percent, Candle Cream supports at 25, Antique Gold finishes at 10 and black and white make up the rest. Cream on burgundy and burgundy on cream pass accessibility at every text size, and gold on burgundy is kept for the logo and large headlines.", rows: [["21.jpg"], ["22.jpg"]] },
       { label: "Photography", body: "Warm, low light and close, like being inside Olivia's after dark. Real moments, deep shadows with room for type, and burgundy always somewhere in the frame.", rows: [["04.jpg"]] },
       { label: "Applications", body: "From the street to the table: a projecting sign with an inviting line, invitation cards, hand drawn illustration and gold foil kraft paper bags.", rows: [["08.jpg"], ["09.jpg", "10.jpg"], ["11.jpg"]] }
     ]
