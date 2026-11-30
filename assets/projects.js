@@ -70,7 +70,6 @@ window.PROJECTS = [
       "13.jpg": "Olivia's logo construction diagram showing the rising baseline, 2.74 to 1 proportion and WINE BAR descriptor",
       "14.jpg": "Olivia's logo versions: gold on burgundy, burgundy on cream, cream on photography and black on white",
       "15.jpg": "Olivia's logo clear space and minimum size, with the script only version for small sizes",
-      "16.jpg": "Six incorrect uses of the Olivia's logo: stretched, rotated, recoloured, retyped, with effects and on low contrast",
       "17.jpg": "Merriweather, the primary typeface for Olivia's headlines, menus and body copy",
       "18.jpg": "Plus Jakarta Sans, the secondary typeface for Olivia's labels, dates and prices",
       "19.jpg": "Olivia's type weights: Merriweather Light and Regular, Plus Jakarta Sans Regular and Medium",
@@ -82,7 +81,7 @@ window.PROJECTS = [
       { label: "Brief", body: "Whitestone is a family neighbourhood with no wine bars nearby, so locals aged 30 to 50 often take an Uber far from home for a night out. Olivia's is a stylish, welcoming place close to home, with an extensive wine list and an Italian fusion menu from the chef at Mario's Pizza. The goal is a community gathering place with a busy calendar of wine tastings, guest chef nights and sports nights.", rows: [["03.jpg"]] },
       { label: "Identity", body: "A flowing script wordmark, signed like a host's name on a reservation and rising about ten degrees from left to right, like an evening getting better. Wide set WINE BAR capitals give it a modern counterweight. The palette comes from the room itself: Velvet Burgundy, Candle Cream and a touch of Antique Gold, with Merriweather and Plus Jakarta Sans carrying the words.", rows: [["01.jpg", "02.jpg"], ["05.jpg"]] },
       { label: "Voice", body: "Elegant but never stuffy, warm but never cheesy. One rule keeps it balanced: if a choice feels stuffy, make it warmer, and if it feels too casual, make it more refined. Lines like 'Every evening deserves a little Italian' and 'La dolce vita, one glass at a time' keep it local, playful and a little Italian.", rows: [["06.jpg", "07.jpg"], ["12.jpg"]] },
-      { label: "Logo", body: "The wordmark is drawn on a rising baseline of about ten degrees, with WINE BAR set flush right beneath it at roughly a fifth of the logo height. The proportion is fixed at 2.74 to 1 and the clear space is half the height of the lowercase a on every side. It never goes below 30 mm in print or 140 px on screen, and below that the script works alone. Four colour versions cover every background, and six examples show what never to do.", rows: [["13.jpg"], ["14.jpg"], ["15.jpg"], ["16.jpg"]] },
+      { label: "Logo", body: "The wordmark is drawn on a rising baseline of about ten degrees, with WINE BAR set flush right beneath it at roughly a fifth of the logo height. The proportion is fixed at 2.74 to 1 and the clear space is half the height of the lowercase a on every side. It never goes below 30 mm in print or 140 px on screen, and below that the script works alone. Four colour versions cover every background.", rows: [["13.jpg"], ["14.jpg"], ["15.jpg"]] },
       { label: "Typography", body: "Two typefaces with two jobs. Merriweather, a warm serif with soft, slightly old world shapes, carries the feeling in headlines, taglines and menus. Plus Jakarta Sans, a clean geometric sans that echoes the WINE BAR lettering, carries the details: labels, dates and prices, set small and spaced out. Hierarchy comes from size and weight, never from italics, and both fonts are free for commercial use.", rows: [["17.jpg", "18.jpg"], ["19.jpg"], ["20.jpg"]] },
       { label: "Colour", body: "Velvet Burgundy leads at about 55 percent, Candle Cream supports at 25, Antique Gold finishes at 10 and black and white make up the rest. Cream on burgundy and burgundy on cream pass accessibility at every text size, and gold on burgundy is kept for the logo and large headlines.", rows: [["21.jpg"], ["22.jpg"]] },
       { label: "Photography", body: "Warm, low light and close, like being inside Olivia's after dark. Real moments, deep shadows with room for type, and burgundy always somewhere in the frame.", rows: [["04.jpg"]] },
@@ -99,10 +98,25 @@ window.PROJECTS = [
     summary: "Identity, voice and a full brand book for a New York wholesale bakery that makes over a thousand breads, pastries, cakes, cookies and pies.",
     cover: "01.jpg",
     swatch: { bg: "#211F5C", fg: "#F9F8E8" },
+    alt: {
+      "10.jpg": "Bakehouse NY logo overview: the BH monogram in a double ringed seal above the BAKEHOUSE wordmark",
+      "11.jpg": "Bakehouse NY logo versions: the full logo, the logo mark and the wordmark",
+      "12.jpg": "Bakehouse NY logo safe zone, one quarter of the mark width on every side",
+      "13.jpg": "Bakehouse NY logo colours: Bakehouse blue, cream and black with their values",
+      "14.jpg": "Bakehouse NY logo on cream, light tints, blue and black backgrounds",
+      "15.jpg": "Bakehouse NY primary colours: Bakehouse blue 211F5C, cream F9F8E8 and black 060611",
+      "16.jpg": "Bakehouse NY colour contrast examples with measured ratios",
+      "17.jpg": "Caslon Ionic Light and Satoshi, the Bakehouse NY brand typefaces",
+      "18.jpg": "Bakehouse NY basic type hierarchy for headlines, body copy and editorial copy",
+      "19.jpg": "Bakehouse NY pull quote hierarchy with eyebrow, quote and speaker name"
+    },
     chapters: [
       { label: "Brief", body: "Bakehouse NY bakes for restaurants, cafés, hotels and caterers across New York, alongside its own neighbourhood café. Most of the business, 75% or more, is wholesale.", rows: [["02.jpg"]] },
       { label: "Positioning", body: "Plenty of wholesale suppliers sound cold and transactional. Bakehouse NY is the warm one: the same bakery, the same founders and the same products made from scratch, whoever it is talking to. One line carries it everywhere: baked from scratch since 2016.", rows: [["03.jpg"], ["04.jpg"]] },
       { label: "Identity", body: "A BH monogram set inside a seal with a double ring, paired with the BAKEHOUSE wordmark. The seal works on its own as a stamp, sticker or profile picture, and the type pairs Caslon Ionic with Satoshi on blue, cream and black.", rows: [["06.jpg", "07.jpg"], ["08.jpg", "09.jpg"]] },
+      { label: "Logo", body: "The logo pairs the BH monogram, set inside a double ringed seal, with the BAKEHOUSE wordmark. Three versions come from the master files: the full logo for signage, packaging and documents, the logo mark for small or square spaces, and the wordmark for wide, short spaces. The clear space around it is one quarter of the mark's width, and it appears in Bakehouse blue on light backgrounds and in cream on blue or black.", rows: [["10.jpg"], ["11.jpg"], ["12.jpg"], ["13.jpg"], ["14.jpg"]] },
+      { label: "Colour", body: "Three colours taken from the master palette: Bakehouse Blue 211F5C, Cream F9F8E8 and Black 060611. Blue carries the brand, cream gives it warmth and black is for text. Contrast is measured, with 4.5 to 1 as the minimum for body text. Cream on blue reaches 13.9 to 1 and black on cream 18.8 to 1.", rows: [["15.jpg"], ["16.jpg"]] },
+      { label: "Typography", body: "Caslon Ionic Light is the primary typeface, for headlines, titles and key statements. Satoshi is the secondary typeface, for body text, labels and supporting information. Caslon Ionic is for anything people should remember, and Satoshi is for anything they need to read quickly. Type is left aligned and in sentence case, and pull quotes follow the same system.", rows: [["17.jpg"], ["18.jpg"], ["19.jpg"]] },
       { label: "Voice", body: "A master baker's voice: confident, warm and expert without pretension. No hype, never snobbish, never corporate. The book shows it line by line, so 'Croissants made from scratch, baked fresh daily' goes out and 'next level croissants you'll crave' never does.", rows: [["05.jpg", "01.jpg"]] }
     ]
   },
